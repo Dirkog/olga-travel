@@ -1,0 +1,15 @@
+# robots.txt для Города и Реки
+# https://gorodareki.ru
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /*?*
+
+# Sitemap
+Sitemap: https://gorodareki.ru/sitemap.xml
+
+# Замедление для ботов
+Crawl-delay: 1
